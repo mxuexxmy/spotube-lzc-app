@@ -1,0 +1,8 @@
+services:
+  spotube:
+    container_name: Spotube
+    image: ghcr.io/linuxserver/spotube:latest
+    volumes:
+      - ./spotube:/config
+    ports:
+      - 3431:3000

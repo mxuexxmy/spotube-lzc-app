@@ -1,0 +1,30 @@
+{
+  "name": "Spotube",
+  "package": "xyz.mxue.spotube",
+  "description": "一款开源的跨平台 Spotify 客户端，无需付费订阅，支持离线播放、歌词同步等功能，注重隐私且体验流畅。",
+  "homepage": "https://github.com/KRTirtho/spotube",
+  "author": "KRTirtho",
+  "app_features": [],
+  "subdomain": "spotube",
+  "version": "0.0.1",
+  "iconPath": "spotube-logo.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "spotube_3431_3000": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_ghcr.io_linuxserver_spotube_latest": {
+    "originalImage": "ghcr.io/linuxserver/spotube:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/linuxserver/spotube:b220d3bc97bf3c5b",
+    "timestamp": "2025-04-09T15:55:22.769Z"
+  },
+  "spotube_volume_/config_action": "emptyDir",
+  "spotube_volume_/config_location": "app_data"
+}

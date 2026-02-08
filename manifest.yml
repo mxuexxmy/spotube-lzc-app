@@ -1,0 +1,21 @@
+lzc-sdk-version: "0.1"
+name: Spotube
+package: xyz.mxue.spotube
+version: 0.0.1
+description: 一款开源的跨平台 Spotify 客户端，无需付费订阅，支持离线播放、歌词同步等功能，注重隐私且体验流畅。
+homepage: https://github.com/KRTirtho/spotube
+author: KRTirtho
+application:
+  subdomain: spotube
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://spotube.xyz.mxue.spotube.lzcapp:3000/
+services:
+  spotube:
+    image: registry.lazycat.cloud/mxuexxmy/linuxserver/spotube:b220d3bc97bf3c5b
+    binds:
+      - /lzcapp/var/config:/config
